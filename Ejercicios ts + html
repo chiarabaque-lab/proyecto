@@ -1,0 +1,54 @@
+1. function ej1(): void{
+
+let num:number=parseInt(prompt("Ingrese un numero")|| "0");
+
+     if(num%2==0){
+        alert("Es par");
+     }else{
+        alert("Es impar");
+     }
+}
+2. function ej2():void{
+
+  let v0=parseFloat(prompt("Velocidad inicial") || "0");
+            let v=parseFloat(prompt("Velocidad final") || "0");
+            let a=parseFloat(prompt("Aceleracion") || "1" );
+            let t: number = (v-v0) / a;
+            alert("Tiempo: " + t);
+}
+3.  let precio: number=parseFloat(prompt("Precio") || "0");
+        let total: number=precio * 1.21;
+
+        alert("Precio final: " + total);
+4. function ej4(): void{
+let mb: numver=parseFloat(prompt("MB") || "0");
+let kb: number = mb * 1024;
+
+alert("KB: " + kb);
+}
+
+5.    function ej5(): void{
+        let lado: number = parseFloat(prompt("Lado") || "0");
+        let area: number = lado*lado;
+
+        if(area>25){
+            alert("Area es mayor a 25");
+        }
+        else{
+            alert("Area es menor o igual a 25");
+        }
+    }
+
+6. function ej6(): void{
+    let hora: number=parseFloat(prompt("Hora") || "0");
+    let segundos: number=hora*3600;
+    alert("Segundos: "+ segundos);
+}
+
+7. function ej7(): void{
+    let c1: number= parseFloat(prompt ("Cateto 1") || "0");
+    let c2: number= parseFloat(prompt ("Cateto 2") || "0");
+    let area: number = (c1 * c2) /2;
+    alert("Area: " + area);
+
+}
